@@ -1,14 +1,14 @@
-<svg viewBox="0 0 108 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg viewBox="0 0 108 58" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="ziaArrowGrad" x1="10" y1="42" x2="98" y2="38" gradientUnits="userSpaceOnUse">
+    <linearGradient id="ziaArrowGrad" x1="27" y1="40" x2="76" y2="40" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#6366F1" />
-      <stop offset="48%" stop-color="#00E5FF" />
+      <stop offset="50%" stop-color="#00E5FF" />
       <stop offset="100%" stop-color="#7DF9FF" />
     </linearGradient>
   </defs>
   <path d="M12 10H42L15 34H42" stroke="#FFFFFF" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M58 34L75.5 9.5L93 34" stroke="#FFFFFF" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round" />
   <path d="M65 25.5H86" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round" />
-  <path d="M11 40.5C33 53.5 68 53.5 94 40.2" stroke="url(#ziaArrowGrad)" stroke-width="4.3" stroke-linecap="round" />
-  <path d="M84.5 37.6L96.2 39.2L90.8 49.5" stroke="url(#ziaArrowGrad)" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M27 40C27 55 75.5 55 75.5 40.5" stroke="url(#ziaArrowGrad)" stroke-width="4.2" stroke-linecap="round" />
+  <path d="M69.2 44.5L75.5 38.8L81.8 44.5" stroke="url(#ziaArrowGrad)" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
 </svg>

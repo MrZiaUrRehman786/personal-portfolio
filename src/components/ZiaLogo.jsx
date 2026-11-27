@@ -4,21 +4,21 @@ export function ZiaLogo({ className = "zia-logo" }) {
   return (
     <svg
       className={className}
-      viewBox="0 0 108 56"
+      viewBox="0 0 108 58"
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       role="img"
       aria-label="Zia logo"
     >
       <defs>
-        <linearGradient id="ziaArrowGrad" x1="10" y1="42" x2="98" y2="38" gradientUnits="userSpaceOnUse">
+        <linearGradient id="ziaArrowGrad" x1="27" y1="40" x2="76" y2="40" gradientUnits="userSpaceOnUse">
           <stop offset="0%" stopColor="#6366F1" />
-          <stop offset="48%" stopColor="#00E5FF" />
+          <stop offset="50%" stopColor="#00E5FF" />
           <stop offset="100%" stopColor="#7DF9FF" />
         </linearGradient>
       </defs>
 
-      {/* Z */}
+      {/* Z (center x = 27) */}
       <path
         d="M12 10H42L15 34H42"
         stroke="#FFFFFF"
@@ -27,7 +27,7 @@ export function ZiaLogo({ className = "zia-logo" }) {
         strokeLinejoin="round"
       />
 
-      {/* A */}
+      {/* A (center x = 75.5) */}
       <path
         d="M58 34L75.5 9.5L93 34"
         stroke="#FFFFFF"
@@ -42,17 +42,17 @@ export function ZiaLogo({ className = "zia-logo" }) {
         strokeLinecap="round"
       />
 
-      {/* Curved smile-arrow joining Z to A (acting as the 'i' bridge) */}
+      {/* U-shaped arrow from center of Z (x=27) to center of A (x=75.5) */}
       <path
-        d="M11 40.5C33 53.5 68 53.5 94 40.2"
+        d="M27 40C27 55 75.5 55 75.5 40.5"
         stroke="url(#ziaArrowGrad)"
-        strokeWidth="4.3"
+        strokeWidth="4.2"
         strokeLinecap="round"
       />
       <path
-        d="M84.5 37.6L96.2 39.2L90.8 49.5"
+        d="M69.2 44.5L75.5 38.8L81.8 44.5"
         stroke="url(#ziaArrowGrad)"
-        strokeWidth="3.9"
+        strokeWidth="3.8"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
