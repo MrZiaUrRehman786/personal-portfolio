@@ -105,6 +105,24 @@ textarea {
   letter-spacing: -0.02em;
 }
 
+.brand-logo-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.zia-logo {
+  height: 44px;
+  width: auto;
+  display: block;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.brand-logo-link:hover .zia-logo {
+  transform: translateY(-1px) scale(1.04);
+  filter: drop-shadow(0 0 12px rgba(0, 229, 255, 0.45));
+}
+
 .brand-mark {
   display: grid;
   place-items: center;

@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { Routes, Route, Link, useLocation, useNavigate, useParams } from "react-router-dom";
 import { StarfieldCanvas, WireframePolyhedron } from "./components/CosmicVisuals";
 import { TiltCard } from "./components/TiltCard";
+import { ZiaLogo } from "./components/ZiaLogo";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -227,9 +228,13 @@ function Nav() {
   return (
     <header className="nav-wrap">
       <nav className="nav container">
-        <Link className="brand" to="/" onClick={() => setOpen(false)}>
-          <span className="brand-mark">{profile.brandInitial}</span>
-          <span className="brand-text">{profile.brandName}</span>
+        <Link
+          className="brand brand-logo-link"
+          to="/"
+          onClick={() => setOpen(false)}
+          aria-label="Zia Ur Rehman — Home"
+        >
+          <ZiaLogo />
         </Link>
 
         <div className={`nav-links ${open ? "open" : ""}`}>
